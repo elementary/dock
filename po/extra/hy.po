@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-25 16:31+0000\n"
-"PO-Revision-Date: 2026-11-13 20:04+0000\n"
+"PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/dock-"
 "extra/hy/>\n"
@@ -61,7 +61,7 @@ msgstr "Շտկվել են Dock-ի սահմանները, երբ թաքցնելո�
 msgid "Fixes a crash when dragging a file that's not a launcher to the dock"
 msgstr ""
 "Շտկում է խափանումը, որը տեղի էր ունենում գործարկիչ (launcher) չհանդիսացող "
-"ֆայլը Dock-ի վրա քաշելիս։"
+"ֆայլը Dock-ի վրա քաշելիս"
 
 #: data/dock.metainfo.xml.in:121
 msgid ""
