@@ -24,6 +24,19 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Updated translations</p>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/dock/issues/495">Duplicate background apps</issue>
+        <issue url="https://github.com/elementary/dock/issues/593">Dock shows background apps twice (even triple somtimes)</issue>
+        <issue url="https://github.com/elementary/dock/issues/581">Dock context menu reports wrong GPU in some cases.</issue>
+        <issue url="https://github.com/elementary/dock/issues/545">Missing bottom margin for workspaces boxes</issue>
+        <issue url="https://github.com/elementary/dock/issues/211">Launch Applications Inside a systemd Scope/Service.</issue>
+      </issues>
+    </release>
+
     <release version="8.3.3" date="2026-05-01" urgency="medium">
       <description>
         <p>Updated translations</p>
