@@ -1,3 +1,9 @@
+io.elementary.dock (9.0.0) resolute; urgency=medium
+
+  * Release 9.0.0
+
+ -- Danielle Foré <danielle@elementary.io>  Tue, 08 Dec 2026 13:48:21 -0800
+
 io.elementary.dock (8.3.3) noble; urgency=medium
 
   * Release 8.3.3
