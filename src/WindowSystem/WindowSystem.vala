@@ -26,8 +26,8 @@
         try {
             desktop_integration = yield GLib.Bus.get_proxy<Dock.DesktopIntegration> (
                 SESSION,
-                "org.pantheon.gala",
-                "/org/pantheon/gala/DesktopInterface"
+                "io.elementary.gala.DesktopIntegration",
+                "/io/elementary/gala/DesktopIntegration"
             );
 
             yield sync_windows ();
