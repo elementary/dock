@@ -4,7 +4,7 @@
  */
 
 public class Dock.WindowDragManager : Object {
-    [DBus (name = "io.elementary.desktop.wm.WindowDragProvider")]
+    [DBus (name = "io.elementary.gala.WindowDragProvider")]
     private interface WindowDragProvider : Object {
         public signal void enter (uint64 window_id);
         public signal void motion (int x, int y);
@@ -29,7 +29,7 @@ public class Dock.WindowDragManager : Object {
 
     private async void connect_to_dbus () {
         try {
-            provider = yield Bus.get_proxy (SESSION, "io.elementary.gala", "/io/elementary/gala");
+            provider = yield Bus.get_proxy (SESSION, "io.elementary.gala.WindowDragProvider", "/io/elementary/gala/WindowDragProvider");
             provider.enter.connect (on_enter);
             provider.motion.connect (on_motion);
             provider.leave.connect (on_leave);

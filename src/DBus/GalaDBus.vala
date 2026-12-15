@@ -3,14 +3,14 @@
  * SPDX-FileCopyrightText: 2025 elementary, Inc. (https://elementary.io)
  */
 
-[DBus (name = "org.pantheon.gala")]
+[DBus (name = "io.elementary.gala")]
 public interface Dock.GalaDBus : Object {
     public abstract async void perform_action (int action) throws DBusError, IOError;
 
     private static GalaDBus? proxy;
     public static async void init () {
         try {
-            proxy = yield Bus.get_proxy (SESSION, "org.pantheon.gala", "/org/pantheon/gala");
+            proxy = yield Bus.get_proxy (SESSION, "io.elementary.gala", "/io/elementary/gala");
         } catch (Error e) {
             warning ("Failed to get Gala DBus proxy: %s", e.message);
         }
