@@ -1,7 +1,7 @@
 project(
   'io.elementary.dock',
   'vala', 'c',
-  version: '9.0.0',
+  version: '9.1.0',
   meson_version: '>=0.58'
 )
 
