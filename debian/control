@@ -13,6 +13,9 @@ Standards-Version: 4.1.1
 
 Package: io.elementary.dock
 Architecture: any
-Depends: gala (>= 8.3.0), ${misc:Depends}, ${shlibs:Depends}
+Depends:
+  gala (>= 9.0.0),
+  ${misc:Depends},
+  ${shlibs:Depends}
 Recommends: switcheroo-control
 Description: Launch commonly used apps
