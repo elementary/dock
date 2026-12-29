@@ -2,7 +2,7 @@ Source: io.elementary.dock
 Section: x11
 Priority: extra
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                libadwaita-1-dev,
                libgnome-desktop-4-dev,
                libgranite-7-dev,
