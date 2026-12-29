@@ -62,19 +62,19 @@ io.elementary.dock (8.0.2) jammy; urgency=medium
 
   * Release 8.0.2 (#338)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 12 Dec 2024 20:06:43 +0000
+ -- elementary <builds@elementary.io>  Thu, 12 Dec 2024 20:06:43 +0000
 
 io.elementary.dock (8.0.1) jammy; urgency=medium
 
   * Release 8.0.1 (#287)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 23 Oct 2024 15:50:08 +0000
+ -- elementary <builds@elementary.io>  Wed, 23 Oct 2024 15:50:08 +0000
 
 io.elementary.dock (8.0.0) jammy; urgency=medium
 
   * no changes since last release.
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 20 Aug 2024 15:03:36 +0000
+ -- elementary <builds@elementary.io>  Tue, 20 Aug 2024 15:03:36 +0000
 
 io.elementary.dock (0.9.0) jammy; urgency=medium
 
